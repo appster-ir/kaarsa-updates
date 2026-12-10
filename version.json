@@ -1,10 +1,10 @@
 {
   "latest_version": "1.1.0",
   "latest_build": 6,
-  "min_required_build": 1,
-  "force_update": false,
-  "update_title": "نسخه جدید کارسا منتشر شد",
-  "update_message": "امکانات جدید و بهبودهای عملکردی اضافه شده است. لطفاً کارسا را از کافه‌بازار بروزرسانی کنید.",
+  "min_required_build": 6,
+  "force_update": true,
+  "update_title": "بروزرسانی الزامی کارسا (تست)",
+  "update_message": "این یک پیام آزمایشی برای بررسی قفل آپدیت اجباری است.",
   "bazaar_url": "https://cafebazaar.ir/app/ir.appster.kaarsa",
   "announcement": {
     "id": "kaarsa_launch_1",
